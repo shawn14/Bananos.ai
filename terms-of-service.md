@@ -1,14 +1,14 @@
-# Terms of Service for Banano
+# Terms of Service for Bananos
 
 **Last Updated: September 3, 2025**
 
 ## 1. Acceptance of Terms
 
-By downloading, installing, or using Banano ("the App"), you agree to be bound by these Terms of Service ("Terms"). If you do not agree to these Terms, do not use the App.
+By downloading, installing, or using Bananos ("the App"), you agree to be bound by these Terms of Service ("Terms"). If you do not agree to these Terms, do not use the App.
 
 ## 2. Description of Service
 
-Banano is an AI-powered photo transformation application that allows users to:
+Bananos.ai is an AI-powered photo transformation application that allows users to:
 - Transform photos using various AI presets
 - Create custom image transformations
 - Generate images from text descriptions
@@ -17,19 +17,19 @@ Banano is an AI-powered photo transformation application that allows users to:
 ## 3. Fair Use Policy
 
 ### Unlimited Use Within Reason
-While Banano offers unlimited image generation, we implement a Fair Use Policy to ensure quality service for all users:
+While Bananos offers unlimited image generation, we implement a Fair Use Policy to ensure quality service for all users:
 
-- **Daily Limit**: Up to 300 image generations per day
+- **Monthly Limit**: Up to 300 image generations per month
 - **What Counts**: Each AI transformation, generation, or combination counts as one use
-- **Reset**: Usage counters reset daily at midnight (local time)
+- **Reset**: Usage counters reset on the first day of each month
 
 ### Excessive Use
 If you exceed fair use limits:
 - You'll receive a friendly notification
-- You can continue using the app the next day
+- You can continue using the app next month
 - Repeated excessive use may result in temporary restrictions
 
-We believe 300 daily generations provides ample creative freedom while ensuring sustainable service for everyone.
+We believe 300 monthly generations provides ample creative freedom while ensuring sustainable service for everyone.
 
 ## 4. User Responsibilities
 
@@ -53,7 +53,7 @@ You agree to:
 
 ## 6. Prohibited Uses
 
-You may NOT use Banano to:
+You may NOT use Bananos to:
 - Create deepfakes or misleading content
 - Generate inappropriate or explicit content
 - Violate any person's privacy or rights
@@ -99,7 +99,7 @@ TO THE MAXIMUM EXTENT PERMITTED BY LAW:
 
 ## 11. Indemnification
 
-You agree to indemnify and hold harmless Banano, its affiliates, and team members from any claims arising from:
+You agree to indemnify and hold harmless Bananos, its affiliates, and team members from any claims arising from:
 - Your use of the App
 - Content you create
 - Violation of these Terms
@@ -138,8 +138,8 @@ For questions about these Terms:
 
 ## 16. Entire Agreement
 
-These Terms, along with our Privacy Policy, constitute the entire agreement between you and Banano.
+These Terms, along with our Privacy Policy, constitute the entire agreement between you and Bananos.
 
 ---
 
-**By using Banano, you acknowledge that you have read, understood, and agree to be bound by these Terms of Service.**
+**By using Bananos, you acknowledge that you have read, understood, and agree to be bound by these Terms of Service.**

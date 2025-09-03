@@ -1,10 +1,10 @@
-# Privacy Policy for Banano
+# Privacy Policy for Bananos
 
 **Last Updated: September 3, 2025**
 
 ## Overview
 
-Banano ("we", "our", or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, and safeguard your information when you use our iOS application.
+Bananos ("we", "our", or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, and safeguard your information when you use our Bananos.ai iOS application.
 
 ## Information We Collect
 
@@ -45,7 +45,7 @@ We use Google's Gemini AI API to process images. Please refer to [Google's Priva
 
 - We do NOT retain any of your photos or generated images
 - Custom prompts are not stored after processing
-- Usage counters reset daily
+- Usage counters reset monthly
 - All image processing is ephemeral and deleted immediately after generation
 
 ## Your Rights and Choices
@@ -61,7 +61,7 @@ We use Google's Gemini AI API to process images. Please refer to [Google's Priva
 
 ## Children's Privacy
 
-Banano is not intended for children under 13. We do not knowingly collect information from children under 13.
+Bananos.ai is not intended for children under 13. We do not knowingly collect information from children under 13.
 
 ## Security
 
@@ -89,4 +89,4 @@ To exercise these rights, contact us at the email above.
 
 ---
 
-By using Banano, you agree to this Privacy Policy.
+By using Bananos, you agree to this Privacy Policy.
